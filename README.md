@@ -55,8 +55,7 @@ sudo zypper install python3-qt6 polkit
 ## Uso
 
 ```bash
-git clone https://github.com/TU_USUARIO/TU_REPOSITORIO.git
-cd TU_REPOSITORIO
+git clone https://github.com/TuxMaker/OptimizerLinux
 python3 linux_optimizer_redesign.py
 ```
 
